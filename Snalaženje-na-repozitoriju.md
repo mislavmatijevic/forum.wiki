@@ -5,7 +5,7 @@ Ovaj GitHub repozitorij omogućit će ti lagano snalaženje u video lekcijama na
 Imena brancheva i imena commitova na njima odgovaraju idućem video sadržaju na Youtubeu:
 |Branch|Commit|Video|
 |-|-|-|
-|html|Osnovno|[Postavljanje HTML projekta (VSCode)](https://youtu.be/0nXUQ5TXJNw)|
+|html|Osnovno|[Postavljanje projekta (VSCode)](https://youtu.be/0nXUQ5TXJNw)|
 |css|Pravokutnici|[Osnove CSS-a](https://youtu.be/wnr3qZ2A_Rk)|
 |css|Stranica dorađena.|[Implementiranje CSS-a u projekt](https://youtu.be/5buGPqsDgoA)|
 |php|Osnove PHP-a.|[Osnove PHP-a](https://youtu.be/XtRl6MQT_MY)|
