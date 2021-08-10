@@ -12,5 +12,5 @@ Imena brancheva i imena commitova na njima odgovaraju idućem video sadržaju na
 |php|Implementiran php.|[Implementiranje PHP-a u projekt](https://youtu.be/P4ILeA_oe20)|
 |php|Implementirana baza (osnove).|[Postavljanje MySQL baze](https://youtu.be/I8TqAQZh5ms) / [Komunikacija PHP-a i MySQL baze](https://youtu.be/bAGVqUpdj_k)|
 |js|Dodan hamburger meni...|[Osnove Javascripta](https://youtu.be/tgyrkgabEaA)|
-|js|Dodani AJAX pozivi. Dovršen projekt.|[AJAX pozivi i dovršetak našeg projekta ](https://youtu.be/hbZGDdiTEjs)|
+|js|Dodani AJAX pozivi. Dovršen projekt.|[AJAX pozivi i dovršetak našeg projekta ](https://youtu.be/PvzUgVyT14o)|
 |final|_Za mergeanje pull requestova_|_nema videa_|
